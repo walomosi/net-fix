@@ -1,5 +1,7 @@
 # NetFix
 
+> **Get the build:** [`NetFix-1.0.0.zip`](../../releases/latest) — unzip and double-click, no install.
+
 **Your internet died again and you don't want to reinstall Windows.** NetFix is a one-click network doctor for Windows: diagnose what's wrong, then run the common fixes with a single button.
 
 No installer, no bloatware, no telemetry of its own. One small WinForms exe, .NET Framework 4.8 (already on every Windows box since 2016).
